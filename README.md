@@ -94,13 +94,14 @@ python -m venv .venv
 Activate the environment with `.venv\Scripts\activate` on Windows, or `source .venv/bin/activate` on macOS and Linux. Then:
 
 ```bash
-pip install pandas numpy scikit-learn matplotlib seaborn notebook
-jupyter notebook
+pip install -r requirements.txt
 ```
+
+Open the notebooks in VS Code and select the `.venv` kernel. To use Jupyter in the browser instead, run `pip install notebook` and then `jupyter notebook`.
 
 Run `EDA.ipynb` first to create the clean data, then `Models.ipynb`. The clean data is already included, so you can also go straight to `Models.ipynb`.
 
-Developed with Python 3.15, pandas 3.1, NumPy 2.5, scikit-learn 1.10, Matplotlib 3.11 and seaborn 0.13.
+Developed with Python 3.15.2. The exact library versions are in [`requirements.txt`](requirements.txt).
 
 ## Project Structure
 
@@ -112,6 +113,7 @@ UsedCar-price-prediction/
 ├── images/                        # charts used in this README
 ├── EDA.ipynb                      # cleaning and exploration
 ├── Models.ipynb                   # preprocessing, training, tuning and comparison
+├── requirements.txt               # library versions used
 └── README.md
 ```
 
